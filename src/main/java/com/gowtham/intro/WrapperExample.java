@@ -8,15 +8,14 @@ public class WrapperExample {
         int b = 20;
 
         Swap(a, b);
-        System.out.println("After Swap method a: " + a + " b: " + b);
+        System.out.println("After Swap method a: " + a + " b: " + b);// 20 10
     }
 
     static void Swap(int a, int b) {
         int temp = a;
         a = b;
         b = temp;
-        System.out.println("Inside Swap method a: " + a + " b: " + b);
-        return;
+        System.out.println("Inside Swap method a: " + a + " b: " + b);// 20 10
 
     }
 }
